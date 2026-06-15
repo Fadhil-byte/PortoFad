@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fadhil — Creative Developer Portfolio</title>
+    <meta name="description" content="Portfolio Fadhil - Full-Stack Developer yang berpengalaman dalam Web, Mobile, dan Desktop Development. Lihat proyek-proyek terbaik saya.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Cursor Glow Effect -->
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <!-- Floating Particles -->
+    <canvas id="particleCanvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-bracket">&lt;</span>
+                <span class="logo-text">Fadhil</span>
+                <span class="logo-bracket">/&gt;</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <ul class="mobile-links">
+            <li><a href="#home" class="mobile-link">Home</a></li>
+            <li><a href="#about" class="mobile-link">About</a></li>
+            <li><a href="#skills" class="mobile-link">Skills</a></li>
+            <li><a href="#projects" class="mobile-link">Projects</a></li>
+            <li><a href="#contact" class="mobile-link">Contact</a></li>
+        </ul>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+            <div class="shape shape-4"></div>
+            <div class="shape shape-5"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge scroll-reveal">
+                <span class="badge-dot"></span>
+                Available for Projects
+            </div>
+            <h1 class="hero-title scroll-reveal">
+                <span class="title-line">Hi, I'm</span>
+                <span class="title-name">
+                    <span class="letter" style="--i:0">F</span><span class="letter" style="--i:1">a</span><span class="letter" style="--i:2">d</span><span class="letter" style="--i:3">h</span><span class="letter" style="--i:4">i</span><span class="letter" style="--i:5">l</span>
+                </span>
+            </h1>
+            <p class="hero-subtitle scroll-reveal">
+                <span class="typing-text" id="typingText"></span><span class="typing-cursor">|</span>
+            </p>
+            <p class="hero-description scroll-reveal">
+                Seorang developer yang passionate dalam membangun solusi digital — dari web application, mobile apps, hingga desktop software.
+            </p>
+            <div class="hero-cta scroll-reveal">
+                <a href="#projects" class="btn btn-primary">
+                    <span>Lihat Proyek Saya</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                    </svg>
+                </a>
+                <a href="https://github.com/Fadhil-byte" target="_blank" class="btn btn-outline">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                    </svg>
+                    <span>GitHub</span>
+                </a>
+            </div>
+            <div class="hero-stats scroll-reveal">
+                <div class="stat-item">
+                    <span class="stat-number" data-count="17">0</span>
+                    <span class="stat-label">Repositories</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-count="6">0</span>
+                    <span class="stat-label">Teknologi</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-count="2">0</span>
+                    <span class="stat-label">Tahun Coding</span>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="mouse-wheel"></div>
+            </div>
+            <span>Scroll Down</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about-section" id="about">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <span class="section-tag">✦ Tentang Saya</span>
+                <h2 class="section-title">Mengenal <span class="gradient-text">Fadhil</span></h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-image scroll-reveal">
+                    <div class="image-frame">
+                        <div class="image-placeholder">
+                            <img src="fadhil.jpeg" alt="Foto Fadhil" class="profile-img">
+                        </div>
+                        <div class="image-decoration decoration-1"></div>
+                        <div class="image-decoration decoration-2"></div>
+                        <div class="image-decoration decoration-3"></div>
+                    </div>
+                </div>
+                <div class="about-content scroll-reveal">
+                    <p class="about-text">
+                        Saya adalah seorang <strong>Full-Stack Developer</strong> yang memiliki passion dalam membangun aplikasi digital berkualitas tinggi. Dengan pengalaman di berbagai platform — mulai dari <em>Web Development</em> menggunakan Laravel & Next.js, <em>Mobile Development</em> dengan Kotlin & Android Studio, hingga <em>Desktop Application</em> menggunakan Python.
+                    </p>
+                    <p class="about-text">
+                        Saya percaya bahwa teknologi terbaik adalah yang dapat menyelesaikan masalah nyata. Setiap proyek yang saya kerjakan dibuat dengan dedikasi tinggi terhadap kualitas kode, user experience, dan performa.
+                    </p>
+                    <div class="about-highlights">
+                        <div class="highlight-item">
+                            <div class="highlight-icon" style="--accent: #FF6B6B;">🌐</div>
+                            <div>
+                                <h4>Web Developer</h4>
+                                <p>Laravel, Next.js, PHP, Node.js</p>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-icon" style="--accent: #4ECDC4;">📱</div>
+                            <div>
+                                <h4>Mobile Developer</h4>
+                                <p>Kotlin, Android Studio, Java</p>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-icon" style="--accent: #FFE66D;">🖥️</div>
+                            <div>
+                                <h4>Desktop Developer</h4>
+                                <p>Python, Tkinter, SQLite</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section skills-section" id="skills">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <span class="section-tag">✦ Kemampuan</span>
+                <h2 class="section-title">Tech <span class="gradient-text">Stack</span></h2>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-card scroll-reveal" style="--card-color: #E44D26;">
+                    <div class="skill-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="currentColor"><path d="M1.5 0h21l-1.91 21.563L11.977 24l-8.564-2.438L1.5 0zm7.031 9.75l-.232-2.718 10.059.003.071-.999.07-.999-11.605-.003L6.52 9.75h5.682l-.239 2.718-2.992.895-2.884-.878-.182-2.058h-1.999l.378 4.141 4.687 1.557.043-.013v.004l4.644-1.544.591-6.822H8.531z"/></svg>
+                    </div>
+                    <h3>HTML/CSS</h3>
+                    <div class="skill-bar"><div class="skill-progress" data-progress="90"></div></div>
+                </div>
+                <div class="skill-card scroll-reveal" style="--card-color: #F7DF1E;">
+                    <div class="skill-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="currentColor"><path d="M0 0h24v24H0V0zm22.034 18.276c-.175-1.095-.888-2.015-3.003-2.873-.736-.345-1.554-.585-1.797-1.14-.091-.33-.105-.51-.046-.705.15-.646.915-.84 1.515-.66.39.12.75.42.976.9 1.034-.676 1.034-.676 1.755-1.125-.27-.42-.405-.6-.586-.78-.63-.705-1.469-1.065-2.834-1.035l-.705.089c-.676.165-1.32.525-1.71 1.005-1.14 1.291-.81 3.541.569 4.471 1.365 1.02 3.361 1.244 3.616 2.205.24 1.17-.87 1.545-1.966 1.41-.811-.18-1.26-.586-1.755-1.336l-1.83 1.051c.21.48.45.689.81 1.109 1.74 1.756 6.09 1.666 6.871-1.004.029-.09.24-.705.074-1.65l.046.067zm-8.983-7.245h-2.248c0 1.938-.009 3.864-.009 5.805 0 1.232.063 2.363-.138 2.711-.33.689-1.18.601-1.566.48-.396-.196-.597-.466-.83-.855-.063-.105-.11-.196-.127-.196l-1.825 1.125c.305.63.75 1.172 1.324 1.517.855.51 2.004.675 3.207.405.783-.226 1.458-.691 1.811-1.411.51-.93.402-2.07.397-3.346.012-2.054 0-4.109 0-6.179l.004-.056z"/></svg>
+                    </div>
+                    <h3>JavaScript</h3>
+                    <div class="skill-bar"><div class="skill-progress" data-progress="85"></div></div>
+                </div>
+                <div class="skill-card scroll-reveal" style="--card-color: #777BB4;">
+                    <div class="skill-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="currentColor"><path d="M7.01 10.207h-.944l-.515 2.648h.838c.556 0 .97-.105 1.242-.314.272-.21.455-.559.55-1.049.092-.47.05-.802-.124-.995-.175-.193-.523-.29-1.047-.29zM12 5.688C5.373 5.688 0 8.514 0 12s5.373 6.313 12 6.313S24 15.486 24 12c0-3.486-5.373-6.312-12-6.312zm-3.26 7.451c-.261.25-.575.438-.917.551-.336.108-.765.164-1.285.164H5.357l-.327 1.681H3.652l1.23-6.326h2.65c.797 0 1.378.209 1.744.628.366.418.476 1.002.33 1.752a2.836 2.836 0 0 1-.866 1.55zm5.083.545l.516-2.65h-1.45l-.514 2.65H11l1.23-6.326h1.375l-.38 1.951h1.45l.38-1.951h1.375l-1.23 6.326h-1.377zm7.045-2.1c-.092.47-.28.856-.565 1.156a2.4 2.4 0 0 1-.917.551c-.336.108-.765.164-1.286.164h-1.18l-.327 1.681h-1.378l1.23-6.326h2.649c.797 0 1.378.209 1.744.628.367.418.477 1.002.33 1.752a2.836 2.836 0 0 1-.3.394zm-.95-.645c.092-.47.05-.802-.124-.995-.175-.193-.523-.29-1.047-.29h-.944l-.515 2.648h.838c.556 0 .97-.105 1.242-.314.272-.21.455-.559.55-1.049z"/></svg>
+                    </div>
+                    <h3>PHP / Laravel</h3>
+                    <div class="skill-bar"><div class="skill-progress" data-progress="80"></div></div>
+                </div>
+                <div class="skill-card scroll-reveal" style="--card-color: #7F52FF;">
+                    <div class="skill-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="currentColor"><path d="M24 24H0V0h24v24zM4.14 6L12 21.94 19.86 6H15.6L12 13.47 8.4 6H4.14z"/></svg>
+                    </div>
+                    <h3>Kotlin</h3>
+                    <div class="skill-bar"><div class="skill-progress" data-progress="75"></div></div>
+                </div>
+                <div class="skill-card scroll-reveal" style="--card-color: #3776AB;">
+                    <div class="skill-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="currentColor"><path d="M14.25.18l.9.2.73.26.59.3.45.32.34.34.25.34.16.33.1.3.04.26.02.2-.01.13V8.5l-.05.63-.13.55-.21.46-.26.38-.3.31-.33.25-.35.19-.35.14-.33.1-.3.07-.26.04-.21.02H8.77l-.69.05-.59.14-.5.22-.41.27-.33.32-.27.35-.2.36-.15.37-.1.35-.07.32-.04.27-.02.21v3.06H3.17l-.21-.03-.28-.07-.32-.12-.35-.18-.36-.26-.36-.36-.35-.46-.32-.59-.28-.73-.21-.88-.14-1.05-.05-1.23.06-1.22.16-1.04.24-.87.32-.71.36-.57.4-.44.42-.33.42-.24.4-.16.36-.1.32-.05.24-.01h.16l.06.01h8.16v-.83H6.18l-.01-2.75-.02-.37.05-.34.11-.31.17-.28.25-.26.31-.23.38-.2.44-.18.51-.15.58-.12.64-.1.71-.06.77-.04.84-.02 1.27.05zm-6.3 1.98l-.23.33-.08.41.08.41.23.34.33.22.41.09.41-.09.33-.22.23-.34.08-.41-.08-.41-.23-.33-.33-.22-.41-.09-.41.09-.33.22zM21.1 6.11l.28.06.32.12.35.18.36.27.36.35.35.47.32.59.28.73.21.89.14 1.04.05 1.23-.06 1.23-.16 1.04-.24.86-.32.71-.36.57-.4.45-.42.33-.42.24-.4.16-.36.09-.32.05-.24.02-.16-.01h-8.22v.82h5.84l.01 2.76.02.36-.05.34-.11.31-.17.29-.25.25-.31.24-.38.2-.44.17-.51.15-.58.13-.64.09-.71.07-.77.04-.84.01-1.27-.04-1.07-.14-.9-.2-.73-.25-.59-.3-.45-.33-.34-.34-.25-.34-.16-.33-.1-.3-.04-.25-.02-.2.01-.13v-5.34l.05-.64.13-.54.21-.46.26-.38.3-.32.33-.24.35-.2.35-.14.33-.1.3-.06.26-.04.21-.02.13-.01h5.84l.69-.05.59-.14.5-.21.41-.28.33-.32.27-.35.2-.36.15-.36.1-.35.07-.32.04-.28.02-.21V6.07h2.09l.14.01.21.03zm-6.47 14.25l-.23.33-.08.41.08.41.23.33.33.23.41.08.41-.08.33-.23.23-.33.08-.41-.08-.41-.23-.33-.33-.23-.41-.08-.41.08-.33.23z"/></svg>
+                    </div>
+                    <h3>Python</h3>
+                    <div class="skill-bar"><div class="skill-progress" data-progress="78"></div></div>
+                </div>
+                <div class="skill-card scroll-reveal" style="--card-color: #000000;">
+                    <div class="skill-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="currentColor"><path d="M11.572 0c-.176 0-.31.001-.358.007a19.76 19.76 0 0 1-.364.033C7.443.346 4.25 2.185 2.228 5.012a11.875 11.875 0 0 0-2.119 5.243c-.096.659-.108.854-.108 1.747s.012 1.089.108 1.748c.652 4.506 3.86 8.292 8.209 9.695.779.25 1.6.422 2.534.525.363.04 1.935.04 2.299 0 1.611-.178 2.977-.577 4.323-1.264.207-.106.247-.134.219-.158-.02-.013-.9-1.193-1.955-2.62l-1.919-2.592-2.404-3.558a338.739 338.739 0 0 0-2.422-3.556c-.009-.002-.018 1.579-.023 3.51-.007 3.38-.01 3.515-.052 3.595a.426.426 0 0 1-.206.214c-.075.037-.14.044-.495.044H7.81l-.108-.068a.438.438 0 0 1-.157-.171l-.05-.106.006-4.703.007-4.705.072-.092a.645.645 0 0 1 .174-.143c.096-.047.134-.051.54-.051.478 0 .558.018.682.154.035.038 1.337 1.999 2.895 4.361a10760.433 10760.433 0 0 0 4.735 7.17l1.9 2.879.096-.063a12.317 12.317 0 0 0 2.466-2.163 11.944 11.944 0 0 0 2.824-6.134c.096-.66.108-.854.108-1.748 0-.893-.012-1.088-.108-1.747-.652-4.506-3.859-8.292-8.208-9.695a12.597 12.597 0 0 0-2.499-.523A33.119 33.119 0 0 0 11.573 0zm4.069 7.217c.347 0 .408.005.486.047a.473.473 0 0 1 .237.277c.018.06.023 1.365.018 4.304l-.006 4.218-.744-1.14-.746-1.14v-3.066c0-1.982.01-3.097.023-3.15a.478.478 0 0 1 .233-.296c.096-.05.13-.054.5-.054z"/></svg>
+                    </div>
+                    <h3>Next.js</h3>
+                    <div class="skill-bar"><div class="skill-progress" data-progress="70"></div></div>
+                </div>
+                <div class="skill-card scroll-reveal" style="--card-color: #336791;">
+                    <div class="skill-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="currentColor"><path d="M17.128 0a10.134 10.134 0 0 0-2.755.403l-.063.02A10.922 10.922 0 0 0 12.6.258C11.422.238 10.41.524 9.594 1 8.79.721 7.122.24 5.364.336 4.14.403 2.804.775 1.814 1.82.826 2.865.377 4.477.555 6.645c.05.609.188 1.278.402 2.009.214.73.506 1.52.875 2.352.734 1.654 1.762 3.58 3.102 4.895.668.655 1.452 1.163 2.348 1.28.675.089 1.335-.07 1.898-.428.007.065.012.13.021.194.038.268.088.458.088.458l.004.02a2.117 2.117 0 0 0 .098.39c.16.456.497.988 1.1 1.378-.015.15-.028.3-.028.456a12.02 12.02 0 0 0 .075 1.268c.078.768.238 1.57.588 2.167.35.596.972 1.078 1.78.988 .655-.072 1.124-.417 1.46-.868.335-.45.565-1.014.727-1.647.31-1.218.35-2.72.258-3.95-.013-.174-.03-.337-.05-.49.2-.15.39-.31.567-.49.39-.395.694-.842.93-1.283a7.18 7.18 0 0 0 1.313.255c1.08.092 2.15-.09 2.87-.756.37-.344.612-.797.72-1.322.108-.526.074-1.118-.113-1.742a4.624 4.624 0 0 0-.355-.822c.27-.584.498-1.2.673-1.834.392-1.424.487-2.97-.05-4.345-.54-1.378-1.717-2.426-3.645-2.764A10.397 10.397 0 0 0 17.128 0z"/></svg>
+                    </div>
+                    <h3>PostgreSQL</h3>
+                    <div class="skill-bar"><div class="skill-progress" data-progress="72"></div></div>
+                </div>
+                <div class="skill-card scroll-reveal" style="--card-color: #3DDC84;">
+                    <div class="skill-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="currentColor"><path d="M18.344 8.71c-.707 0-1.279.572-1.279 1.278v4.53a1.278 1.278 0 1 0 2.558 0v-4.53c0-.706-.572-1.278-1.279-1.278zm-12.688 0c-.707 0-1.279.572-1.279 1.278v4.53a1.278 1.278 0 1 0 2.558 0v-4.53A1.277 1.277 0 0 0 5.656 8.71zm8.889-3.478h.001a5.466 5.466 0 0 0-2.146-2.166l.845-1.455a.253.253 0 1 0-.438-.253l-.864 1.487A5.915 5.915 0 0 0 12 2.568a5.89 5.89 0 0 0-.087-.001 5.915 5.915 0 0 0-1.856.277L9.193 1.358a.253.253 0 1 0-.438.253l.845 1.455a5.466 5.466 0 0 0-2.146 2.166H14.545zM10.165 6.4a.477.477 0 1 1 0-.953.477.477 0 0 1 0 .953zm3.67 0a.477.477 0 1 1 0-.954.477.477 0 0 1 0 .954zM7.388 8.71h9.223c.133 0 .246.046.349.107v-.004A1.382 1.382 0 0 1 18.344 7.5h-.04a6.057 6.057 0 0 0-.685-1.182H6.38c-.253.354-.478.734-.657 1.138a1.382 1.382 0 0 1 1.316 1.357v-.004c.103-.06.217-.099.349-.099zm9.224 6.863H7.388c-.134 0-.25-.04-.354-.103v.002a1.382 1.382 0 0 1-1.379 1.37v.001c.178.404.403.784.657 1.138h11.24c.253-.354.478-.734.656-1.138h.001a1.382 1.382 0 0 1-1.245-1.37v-.002c-.103.063-.219.103-.352.103v-.001zm0-6.863v6.863c.75 0 1.381-.615 1.381-1.368V9.478c0-.753-.63-1.368-1.381-1.368zM7.388 8.71c-.75 0-1.38.615-1.38 1.368v4.137c0 .753.63 1.368 1.38 1.368V8.71z"/></svg>
+                    </div>
+                    <h3>Android</h3>
+                    <div class="skill-bar"><div class="skill-progress" data-progress="75"></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section projects-section" id="projects">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <span class="section-tag">✦ Proyek Terbaik</span>
+                <h2 class="section-title">GitHub <span class="gradient-text">Repositories</span></h2>
+                <p class="section-subtitle">6 repository terbaik yang menunjukkan kemampuan saya di berbagai bidang development</p>
+            </div>
+
+            <div class="projects-grid">
+
+                <!-- Project 1: Website Sewa Game -->
+                <article class="project-card scroll-reveal" style="--accent: #FF6B6B; --accent-light: rgba(255,107,107,0.15);">
+                    <div class="project-header">
+                        <div class="project-icon">🎮</div>
+                        <div class="project-meta">
+                            <span class="project-tag">Web Application</span>
+                            <span class="project-lang">
+                                <span class="lang-dot" style="background: #4F5D95;"></span>PHP / Laravel
+                            </span>
+                        </div>
+                    </div>
+                    <h3 class="project-title">Website Sewa Game</h3>
+                    <p class="project-description">
+                        Platform penyewaan game online berbasis Laravel yang memungkinkan pengguna untuk menyewa berbagai jenis game secara digital. Dilengkapi dengan sistem autentikasi pengguna, katalog game dengan detail lengkap, keranjang sewa, serta manajemen transaksi. Backend menggunakan arsitektur MVC Laravel yang terstruktur dengan database MySQL, routing RESTful, dan blade template engine untuk tampilan yang dinamis. Proyek ini menunjukkan kemampuan dalam membangun web application full-stack dengan fitur CRUD lengkap.
+                    </p>
+                    <div class="project-features">
+                        <span class="feature-badge">Laravel MVC</span>
+                        <span class="feature-badge">Authentication</span>
+                        <span class="feature-badge">CRUD</span>
+                        <span class="feature-badge">Blade Template</span>
+                        <span class="feature-badge">MySQL</span>
+                        <span class="feature-badge">Vite</span>
+                    </div>
+                    <div class="project-footer">
+                        <a href="https://github.com/Fadhil-byte/Website-SewaGame" target="_blank" class="project-link">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                            View on GitHub
+                        </a>
+                        <div class="project-stats-mini">
+                            <span>📁 20+ files</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 2: Android Top-Up Game -->
+                <article class="project-card scroll-reveal" style="--accent: #4ECDC4; --accent-light: rgba(78,205,196,0.15);">
+                    <div class="project-header">
+                        <div class="project-icon">💎</div>
+                        <div class="project-meta">
+                            <span class="project-tag">Mobile App</span>
+                            <span class="project-lang">
+                                <span class="lang-dot" style="background: #A97BFF;"></span>Kotlin
+                            </span>
+                        </div>
+                    </div>
+                    <h3 class="project-title">Android Top-Up Game</h3>
+                    <p class="project-description">
+                        Aplikasi mobile Android untuk top-up (pengisian ulang) berbagai game online yang populer. Dibangun menggunakan Kotlin dengan Android Studio, aplikasi ini menyediakan antarmuka yang user-friendly untuk melakukan transaksi pengisian saldo game. Menggunakan arsitektur modern Android dengan Gradle build system, mendukung berbagai jenis game, dan dilengkapi dengan sistem pembayaran yang terintegrasi. Proyek ini mendemonstrasikan kemampuan dalam mobile development menggunakan teknologi native Android.
+                    </p>
+                    <div class="project-features">
+                        <span class="feature-badge">Kotlin</span>
+                        <span class="feature-badge">Android SDK</span>
+                        <span class="feature-badge">Gradle KTS</span>
+                        <span class="feature-badge">Material Design</span>
+                        <span class="feature-badge">Payment System</span>
+                    </div>
+                    <div class="project-footer">
+                        <a href="https://github.com/Fadhil-byte/Android-Top-Up-game" target="_blank" class="project-link">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                            View on GitHub
+                        </a>
+                        <div class="project-stats-mini">
+                            <span>📁 9+ files</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 3: Coffee Shop Laravel -->
+                <article class="project-card scroll-reveal" style="--accent: #FFE66D; --accent-light: rgba(255,230,109,0.15);">
+                    <div class="project-header">
+                        <div class="project-icon">☕</div>
+                        <div class="project-meta">
+                            <span class="project-tag">Web Application</span>
+                            <span class="project-lang">
+                                <span class="lang-dot" style="background: #FF2D20;"></span>Laravel / Blade
+                            </span>
+                        </div>
+                    </div>
+                    <h3 class="project-title">Coffee Shop - Laravel</h3>
+                    <p class="project-description">
+                        Aplikasi web bertema Coffee Shop yang dibangun menggunakan framework Laravel dengan fitur CRUD (Create, Read, Update, Delete) yang lengkap. Website ini memungkinkan pengelolaan menu kopi dan produk, termasuk upload gambar produk, manajemen kategori, serta tampilan katalog yang menarik menggunakan Tailwind CSS. Dilengkapi dengan sistem database migration, seeder, dan model relationship Laravel. Proyek ini menunjukkan pemahaman mendalam tentang Laravel ecosystem termasuk Eloquent ORM, form validation, dan file management.
+                    </p>
+                    <div class="project-features">
+                        <span class="feature-badge">Laravel</span>
+                        <span class="feature-badge">Eloquent ORM</span>
+                        <span class="feature-badge">Tailwind CSS</span>
+                        <span class="feature-badge">CRUD Operations</span>
+                        <span class="feature-badge">File Upload</span>
+                        <span class="feature-badge">Migration</span>
+                    </div>
+                    <div class="project-footer">
+                        <a href="https://github.com/Fadhil-byte/Projek_laravel_Coffe_Shop" target="_blank" class="project-link">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                            View on GitHub
+                        </a>
+                        <div class="project-stats-mini">
+                            <span>📁 25+ files</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 4: Desktop App Python -->
+                <article class="project-card scroll-reveal" style="--accent: #A78BFA; --accent-light: rgba(167,139,250,0.15);">
+                    <div class="project-header">
+                        <div class="project-icon">🖥️</div>
+                        <div class="project-meta">
+                            <span class="project-tag">Desktop App</span>
+                            <span class="project-lang">
+                                <span class="lang-dot" style="background: #3776AB;"></span>Python
+                            </span>
+                        </div>
+                    </div>
+                    <h3 class="project-title">Desktop Product Manager</h3>
+                    <p class="project-description">
+                        Aplikasi desktop berbasis Python dengan GUI menggunakan Tkinter yang berfungsi sebagai sistem manajemen produk lengkap. Aplikasi ini memiliki fitur autentikasi user (login & register) dengan database SQLite terpisah untuk data pengguna dan produk. Terdapat halaman pembuka (splash screen), form registrasi dengan validasi, serta halaman utama untuk mengelola data produk secara CRUD. Arsitektur multi-file yang rapi dengan pemisahan modul untuk login, register, dan manajemen produk menunjukkan penerapan clean code principles dalam desktop development.
+                    </p>
+                    <div class="project-features">
+                        <span class="feature-badge">Python</span>
+                        <span class="feature-badge">Tkinter GUI</span>
+                        <span class="feature-badge">SQLite Database</span>
+                        <span class="feature-badge">Authentication</span>
+                        <span class="feature-badge">CRUD</span>
+                        <span class="feature-badge">Multi-Module</span>
+                    </div>
+                    <div class="project-footer">
+                        <a href="https://github.com/Fadhil-byte/Projek_Desktop" target="_blank" class="project-link">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                            View on GitHub
+                        </a>
+                        <div class="project-stats-mini">
+                            <span>📁 8 files</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 5: E-Ticket System -->
+                <article class="project-card scroll-reveal" style="--accent: #06D6A0; --accent-light: rgba(6,214,160,0.15);">
+                    <div class="project-header">
+                        <div class="project-icon">🎫</div>
+                        <div class="project-meta">
+                            <span class="project-tag">Full-Stack Web</span>
+                            <span class="project-lang">
+                                <span class="lang-dot" style="background: #f7df1e;"></span>Next.js / Prisma
+                            </span>
+                        </div>
+                    </div>
+                    <h3 class="project-title">E-Ticket System</h3>
+                    <p class="project-description">
+                        Sistem e-ticketing modern berbasis Next.js dengan database PostgreSQL yang dikelola menggunakan Prisma ORM. Aplikasi ini menyediakan platform pembelian dan manajemen tiket secara digital dengan antarmuka yang responsif menggunakan Tailwind CSS. Backend menggunakan API routes Next.js untuk komunikasi data, dengan schema database yang terstruktur melalui Prisma migration. Dilengkapi dengan ESLint untuk code quality dan konfigurasi PostCSS untuk styling optimization. Proyek ini mendemonstrasikan kemampuan dalam teknologi modern JavaScript ecosystem.
+                    </p>
+                    <div class="project-features">
+                        <span class="feature-badge">Next.js</span>
+                        <span class="feature-badge">PostgreSQL</span>
+                        <span class="feature-badge">Prisma ORM</span>
+                        <span class="feature-badge">Tailwind CSS</span>
+                        <span class="feature-badge">API Routes</span>
+                        <span class="feature-badge">ESLint</span>
+                    </div>
+                    <div class="project-footer">
+                        <a href="https://github.com/Fadhil-byte/potsgres_E-ticket" target="_blank" class="project-link">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                            View on GitHub
+                        </a>
+                        <div class="project-stats-mini">
+                            <span>📁 17+ files</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 6: Keuangan - Financial Management -->
+                <article class="project-card scroll-reveal" style="--accent: #F59E0B; --accent-light: rgba(245,158,11,0.15);">
+                    <div class="project-header">
+                        <div class="project-icon">💰</div>
+                        <div class="project-meta">
+                            <span class="project-tag">Web Application</span>
+                            <span class="project-lang">
+                                <span class="lang-dot" style="background: #FF2D20;"></span>Laravel / Livewire
+                            </span>
+                        </div>
+                    </div>
+                    <h3 class="project-title">Keuangan - Financial Manager</h3>
+                    <p class="project-description">
+                        Aplikasi manajemen keuangan pribadi berbasis Laravel dengan Livewire untuk interaksi real-time tanpa reload halaman. Dilengkapi dengan dashboard keuangan yang menampilkan ringkasan pemasukan dan pengeluaran, manajemen transaksi (income & expense), kategorisasi pengeluaran, pengelolaan tagihan (bills), serta fitur laporan keuangan (reports). Backend menggunakan arsitektur Livewire component-based dengan model Eloquent untuk Bill, Category, dan Transaction. Proyek ini mendemonstrasikan kemampuan dalam membangun aplikasi SPA-like menggunakan Laravel dan Livewire.
+                    </p>
+                    <div class="project-features">
+                        <span class="feature-badge">Laravel</span>
+                        <span class="feature-badge">Livewire</span>
+                        <span class="feature-badge">Dashboard</span>
+                        <span class="feature-badge">Transactions</span>
+                        <span class="feature-badge">Reports</span>
+                        <span class="feature-badge">MySQL</span>
+                    </div>
+                    <div class="project-footer">
+                        <a href="https://github.com/Fadhil-byte/Keuangan" target="_blank" class="project-link">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                            View on GitHub
+                        </a>
+                        <div class="project-stats-mini">
+                            <span>📁 30+ files</span>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+
+            <div class="projects-cta scroll-reveal">
+                <a href="https://github.com/Fadhil-byte?tab=repositories" target="_blank" class="btn btn-primary btn-large">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                    <span>Lihat Semua 16 Repository</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact-section" id="contact">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <span class="section-tag">✦ Hubungi Saya</span>
+                <h2 class="section-title">Let's <span class="gradient-text">Connect</span></h2>
+                <p class="section-subtitle">Tertarik untuk berkolaborasi? Jangan ragu untuk menghubungi saya!</p>
+            </div>
+            <div class="contact-grid scroll-reveal">
+                <a href="https://github.com/Fadhil-byte" target="_blank" class="contact-card" style="--accent: #FF6B6B;">
+                    <div class="contact-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                    </div>
+                    <h3>GitHub</h3>
+                    <p>@Fadhil-byte</p>
+                </a>
+                <a href="mailto:fadhildanendra07@gmail.com" class="contact-card" style="--accent: #4ECDC4;">
+                    <div class="contact-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                            <polyline points="22,6 12,13 2,6"/>
+                        </svg>
+                    </div>
+                    <h3>Email</h3>
+                    <p>fadhildanendra07@gmail.com</p>
+                </a>
+                <a href="https://maps.google.com/?q=-6.242722,106.872056" target="_blank" class="contact-card" style="--accent: #FFE66D;">
+                    <div class="contact-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                            <circle cx="12" cy="10" r="3"/>
+                        </svg>
+                    </div>
+                    <h3>Location</h3>
+                    <p>6°14'33.8"S 106°52'19.4"E</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span class="logo-bracket">&lt;</span>
+                    <span class="logo-text">Fadhil</span>
+                    <span class="logo-bracket">/&gt;</span>
+                </div>
+                <p class="footer-text">Built with 💜 by Fadhil — © 2026</p>
+                <div class="footer-links">
+                    <a href="https://github.com/Fadhil-byte" target="_blank" aria-label="GitHub">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
